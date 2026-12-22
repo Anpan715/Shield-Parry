@@ -5,3 +5,4 @@ playsound block.anvil.place player @a ~ ~ ~ 0.8 1.5
 # -- 成功処理 --
 scoreboard players operation @s anpan715.shield_parry.parry_cooldown = $anpan715.global.dummyplayer anpan715.shield_parry.parry_success_cooldown
 advancement revoke @s only anpan715:shield_parry/parry_success
+effect give @s strength 2 0 false
