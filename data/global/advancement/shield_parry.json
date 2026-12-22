@@ -1,0 +1,26 @@
+{
+  "display": {
+    "title": "Shield Parry",
+    "description": {
+      "text": "+PARRY",
+      "color": "green",
+      "italic": true
+    },
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "anpan715"
+        }
+      }
+    },
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "parent": "global:root",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

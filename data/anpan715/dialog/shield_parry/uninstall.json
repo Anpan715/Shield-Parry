@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:confirmation",
+  "title": "アンインストール",
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "アンインストール処理を行います。\n本当によろしいですか？"
+  },
+  "inputs": [],
+  "can_close_with_escape": true,
+  "yes": {
+    "label": "アンインストール",
+    "action": {
+      "type": "minecraft:run_command",
+      "command": "function anpan715:shield_parry/dialog/uninstall"
+    }
+  },
+  "no": {
+    "label": "戻る",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "anpan715:shield_parry/admin_panel"
+    }
+  }
+}

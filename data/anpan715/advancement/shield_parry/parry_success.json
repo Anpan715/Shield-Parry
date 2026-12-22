@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "parry_success": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_tags": {
+              "any_of": [
+                "anpan715.shield_parry.parry"
+              ]
+            }
+          }
+        },
+        "damage": {
+          "blocked": false
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "anpan715:shield_parry/advancement/rewards/parry_success"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "Shield Parry 管理画面",
+  "inputs": [],
+  "can_close_with_escape": true,
+  "exit_action": {
+    "label": "閉じる"
+  },
+  "columns": 2,
+  "actions": [
+    {
+      "label": "パリィ成功時クールタイム",
+      "tooltip": "パリィが成功したときのクールタイムを変更します。",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "anpan715:shield_parry/parry_success_cooldown_setting"
+      }
+    },
+    {
+      "label": "パリィ失敗時クールタイム",
+      "tooltip": "パリィが失敗したときのクールタイムを変更します。",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "anpan715:shield_parry/parry_fail_cooldown_setting"
+      }
+    },
+    {
+      "label": "パリィ猶予時間",
+      "tooltip": "パリィの猶予時間を変更します。",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "anpan715:shield_parry/parry_window_setting"
+      }
+    },
+    {
+      "label": "問い合わせ/不具合報告",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "anpan715:shield_parry/contact_and_report"
+      }
+    },
+    {
+      "label": "アンインストール",
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "anpan715:shield_parry/uninstall"
+      }
+    }
+  ]
+}

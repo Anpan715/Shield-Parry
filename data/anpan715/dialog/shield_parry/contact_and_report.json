@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "inputs": [],
+  "can_close_with_escape": false,
+  "exit_action": {
+    "label": "戻る",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "anpan715:shield_parry/admin_panel"
+    }
+  },
+  "columns": 1,
+  "actions": [
+    {
+      "label": "Github",
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://github.com/Anpan715"
+      }
+    },
+    {
+      "label": "X (旧Twitter)",
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://x.com/anpan_apr4"
+      }
+    },
+    {
+      "label": "Youtube",
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://www.youtube.com/@Anpan_Apr.4"
+      }
+    }
+  ]
+}

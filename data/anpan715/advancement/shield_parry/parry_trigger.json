@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "using_shield": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "anpan715.shield_parry.parry_cooldown": {
+              "max": 0
+            }
+          }
+        },
+        "item": {
+          "items": "minecraft:shield"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "anpan715:shield_parry/advancement/rewards/parry_trigger"
+  }
+}

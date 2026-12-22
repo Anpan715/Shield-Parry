@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:confirmation",
+  "title": "",
+  "inputs": [
+    {
+      "type": "minecraft:number_range",
+      "key": "value_key",
+      "label": "",
+      "label_format": "パリィ猶予 : %2$s Tick",
+      "start": 1,
+      "end": 20,
+      "step": 1,
+      "initial": 10
+    }
+  ],
+  "can_close_with_escape": false,
+  "yes": {
+    "label": "適用",
+    "action": {
+      "type": "minecraft:dynamic/run_command",
+      "template": "function anpan715:shield_parry/dialog/set_config {object:anpan715.shield_parry.parry_window,value:$(value_key)}"
+    }
+  },
+  "no": {
+    "label": "キャンセル",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "anpan715:shield_parry/admin_panel"
+    }
+  }
+}
