@@ -1,6 +1,11 @@
-# パリィ処理を開始
-scoreboard players set @s anpan715.shield_parry.parry_time 1
-scoreboard players operation @s anpan715.shield_parry.parry_cooldown = $anpan715.global.dummyplayer anpan715.shield_parry.parry_fail_cooldown
+# マクロをつけてパリィ開始処理呼び出し
+execute store result storage anpan715:shield_parry args.parry_window int 1 \
+    run scoreboard players get $anpan715.global.dummyplayer anpan715.shield_parry.parry_window
 
-# -- 演出 --
-playsound minecraft:item.armor.equip_netherite player @a ~ ~ ~ 0.8 1.5
+execute store result storage anpan715:shield_parry args.player_id int 1 \
+    run scoreboard players get @s anpan715.global.player_id
+
+function anpan715:shield_parry/parry/start with storage anpan715:shield_parry args
+
+# リセット
+# data remove storage anpan715:shield_parry args

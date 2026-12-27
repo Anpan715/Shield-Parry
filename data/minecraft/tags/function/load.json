@@ -1,6 +1,7 @@
 {
     "replace": false,
     "values": [
-        "anpan715:shield_parry/load/main"
+        "anpan715:shield_parry/load/main",
+        "anpan715:global/load"
     ]
 }
