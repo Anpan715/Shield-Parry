@@ -1,11 +1,15 @@
 {
   "pack": {
-    "description": {
-      "text": "+PARRY",
-      "color": "green",
-      "bold": true
+  "description": [
+    {
+      "text": "+"
     },
-    "min_format": 129,
-    "max_format": 129
+    {
+      "text": " PARRY",
+      "color": "green"
+    }
+  ],
+  "min_format": 129,
+  "max_format": 129
   }
 }
