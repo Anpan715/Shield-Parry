@@ -1,5 +1,5 @@
 # 初回フラグを折る
-scoreboard players set $anpan715.global.dummyplayer anpan715.shield_parry.install_massage 1
+scoreboard players set $anpan715.global.dummyplayer anpan715.shield_parry.install_message 1
 
 # インストールメッセージ
 tellraw @a [\
@@ -48,11 +48,13 @@ tellraw @a [\
 ]
 
 # -- スコアボード作成 --
+scoreboard objectives add anpan715.shield_parry.temp dummy
+
 scoreboard objectives add anpan715.shield_parry.parry_time dummy
 
 scoreboard objectives add anpan715.shield_parry.parry_window dummy
 
-scoreboard players set $anpan715.global.dummyplayer anpan715.shield_parry.parry_window 10
+scoreboard players set $anpan715.global.dummyplayer anpan715.shield_parry.parry_window 5
 
 scoreboard objectives add anpan715.shield_parry.parry_success_cooldown dummy
 scoreboard objectives add anpan715.shield_parry.parry_fail_cooldown dummy

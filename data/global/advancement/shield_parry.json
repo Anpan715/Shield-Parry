@@ -1,11 +1,16 @@
 {
   "display": {
     "title": "Shield Parry",
-    "description": {
-      "text": "+PARRY",
-      "color": "green",
-      "italic": true
-    },
+    "description": [
+      {
+        "text": "+",
+        "color": "white"
+      },
+      {
+        "text": " PARRY",
+        "color": "green"
+      }
+    ],
     "icon": {
       "id": "minecraft:player_head",
       "components": {
