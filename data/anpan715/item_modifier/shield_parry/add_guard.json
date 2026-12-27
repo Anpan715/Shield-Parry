@@ -3,5 +3,5 @@
   "enchantments": {
     "anpan715:shield_parry_guard": 1
   },
-  "function": "minecraft:set_enchantments"
+  "type": "minecraft:set_enchantments"
 }
