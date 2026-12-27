@@ -1,3 +1,5 @@
+execute if entity @s[tag=anpan715.shield_parry.success] run return 0
+
 # 演出
 particle minecraft:firework ~ ~1 ~ 0.2 0.5 0.2 0.1 10 normal @a
 playsound block.anvil.place player @a ~ ~ ~ 0.8 1.5

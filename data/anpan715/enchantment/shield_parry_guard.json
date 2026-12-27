@@ -1,0 +1,56 @@
+{
+  "anvil_cost": 0,
+  "description": {
+    "text": ""
+  },
+  "effects": {
+    "minecraft:damage_immunity": [
+      {
+        "effect": {},
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "anpan715.shield_parry.parry_time": {
+              "min": 1
+            }
+          }
+        }
+      }
+    ],
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "effect": {
+          "function": "anpan715:shield_parry/advancement/rewards/parry_success",
+          "type": "minecraft:run_function"
+        },
+        "enchanted": "victim",
+        "requirements": {
+          "condition": "minecraft:entity_scores",
+          "entity": "this",
+          "scores": {
+            "anpan715.shield_parry.parry_time": {
+              "min": 1
+            }
+          }
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "primary_items": "minecraft:shield",
+  "slots": [
+    "hand"
+  ],
+  "supported_items": "minecraft:shield",
+  "weight": 1
+}

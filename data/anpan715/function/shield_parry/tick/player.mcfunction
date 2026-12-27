@@ -11,10 +11,13 @@ execute if score @s anpan715.shield_parry.parry_time = $anpan715.global.dummypla
 execute if score @s anpan715.shield_parry.parry_time matches ..0 \
     run function anpan715:shield_parry/parry/end
 
-#　自分用AECを自分にTP
-execute at @s as @e[tag=anpan715.shield_parry.resis_aec,type=area_effect_cloud] \
-    if score @s anpan715.global.player_id = @p anpan715.global.player_id \
-        run tp @s ~ ~ ~
+# 盾にダメージ無効化用の隠しエンチャントを付ける
+execute if items entity @s weapon.mainhand minecraft:shield \
+    unless items entity @s weapon.mainhand minecraft:shield[minecraft:enchantments~[{enchantments:"anpan715:shield_parry_guard"}]] \
+        run item modify entity @s weapon.mainhand anpan715:shield_parry/add_guard
+execute if items entity @s weapon.offhand minecraft:shield \
+    unless items entity @s weapon.offhand minecraft:shield[minecraft:enchantments~[{enchantments:"anpan715:shield_parry_guard"}]] \
+        run item modify entity @s weapon.offhand anpan715:shield_parry/add_guard
 
 # クールタイムインジケータ
 function anpan715:shield_parry/indicator/main

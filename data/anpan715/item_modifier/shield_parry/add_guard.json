@@ -1,0 +1,7 @@
+{
+  "add": true,
+  "enchantments": {
+    "anpan715:shield_parry_guard": 1
+  },
+  "function": "minecraft:set_enchantments"
+}
